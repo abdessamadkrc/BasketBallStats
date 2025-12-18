@@ -1,0 +1,63 @@
+================================================================================
+🚨 PROJECT CANNOT RUN YET - MISSING SOFTWARE
+================================================================================
+
+CURRENT STATUS:
+❌ Node.js is NOT installed
+✅ XAMPP is installed (but MySQL not running)
+✅ All project files are ready
+
+================================================================================
+QUICK START - DO THESE 3 THINGS:
+================================================================================
+
+1️⃣  INSTALL NODE.JS
+   • Download from: https://nodejs.org/
+   • Click "Download Node.js (LTS)"
+   • Run installer
+   • Click Next through all steps
+   • RESTART your computer after installing
+
+2️⃣  START MYSQL
+   • Open XAMPP Control Panel
+   • Click "Start" button next to MySQL
+   • Wait for green "Running" status
+
+3️⃣  RUN THIS BATCH FILE
+   • Double-click: START_PROJECT.bat
+   • OR manually run:
+      Terminal 1: cd server && npm start
+      Terminal 2: cd NBA && npm run dev
+
+================================================================================
+WHAT YOU'LL GET:
+================================================================================
+
+✅ Backend API: http://localhost:8082
+✅ Frontend App: http://localhost:5173
+✅ Admin Login:
+   Email: admin@gmail.com
+   Password: 12345
+
+================================================================================
+ALTERNATIVE: MANUAL STEPS (After installing Node.js)
+================================================================================
+
+Step 1: Import Database (if not done already)
+   • Start XAMPP → Start MySQL
+   • Open: http://localhost/phpmyadmin
+   • Create database: nbadb
+   • Import: Database\nbadb.sql
+
+Step 2: Install & Run Backend
+   cd server
+   npm install
+   npm start
+
+Step 3: Install & Run Frontend (NEW TERMINAL)
+   cd NBA
+   npm install
+   npm run dev
+
+================================================================================
+

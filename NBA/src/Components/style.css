@@ -1,0 +1,18 @@
+.teams_image{
+    width: 45px;
+    height:45px;
+    border-radius:50%;
+
+}
+
+.players_image{
+    width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+body{
+    background-color: #111524   ;
+}
+
+

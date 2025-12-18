@@ -1,0 +1,67 @@
+================================================================================
+🏀 BASKETBALL STATS PROJECT - INSTALLATION GUIDE
+================================================================================
+
+Since you formatted your PC, you need to reinstall software before running.
+
+STEPS TO RUN THE PROJECT:
+
+1️⃣  INSTALL NODE.JS (Required)
+   Download: https://nodejs.org/
+   • Choose LTS version
+   • Install it
+   • RESTART your computer or open new terminal
+
+2️⃣  INSTALL XAMPP (Required - for database)
+   Download: https://www.apachefriends.org/
+   • Install XAMPP
+   • Open XAMPP Control Panel
+   • Click "Start" button for MySQL
+
+3️⃣  CREATE DATABASE
+   • Open browser: http://localhost/phpmyadmin
+   • Click "New" on left sidebar
+   • Name: nbadb
+   • Create database button
+   
+   • Click on "nbadb" database
+   • Click "Import" tab
+   • Choose file button → Select: Database\nbadb.sql
+   • Click "Go" button at bottom
+
+4️⃣  RUN THE PROJECT
+   
+   Option A (Easiest):
+   Double-click: START_PROJECT.bat
+   
+   Option B (Manual):
+   Open 2 terminal windows:
+   
+   Terminal 1 - Backend:
+   cd server
+   npm install
+   npm start
+   
+   Terminal 2 - Frontend:
+   cd NBA
+   npm install
+   npm run dev
+
+5️⃣  ACCESS APPLICATION
+   Frontend: http://localhost:5173
+   Backend:  http://localhost:8082
+   
+   ADMIN LOGIN:
+   Email: admin@gmail.com
+   Password: 12345
+
+================================================================================
+
+NEED HELP?
+- Make sure MySQL is running in XAMPP Control Panel
+- Check if database "nbadb" exists in phpMyAdmin
+- Restart terminals after installing Node.js
+- All files are ready to go once software is installed!
+
+================================================================================
+

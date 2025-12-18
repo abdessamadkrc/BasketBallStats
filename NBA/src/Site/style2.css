@@ -1,0 +1,28 @@
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    margin: 0 auto;
+    font-family: sans-serif;
+}
+
+.team {
+    display: flex;
+    align-items: center;
+}
+
+.team img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.team-name,
+.score {
+    font-size: 2em;
+}
+
+.timer {
+    font-size: 3em;
+}
